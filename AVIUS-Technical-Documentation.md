@@ -1,5 +1,3 @@
-**AVIUS Technical Documentation**
-
 **Introduction**
 
 AVIUS is a next-generation electric Vertical Takeoff and Landing (eVTOL)
@@ -16,9 +14,7 @@ adaptive control techniques to handle dynamic conditions in flight.
 Unlike legacy UAV control solutions, which often have fixed control
 algorithms and limited adaptability to unforeseen conditions, AVIUS is
 built to learn and adapt on the fly. Legacy multicopter systems
-typically cannot easily adjust to unmodeled or drifting conditions​ [[ipo.lbl.gov]](https://ipo.lbl.gov/machine-learning-based-stabilization-controller-for-complex-or-unstable-environments/#:~:text=Traditional%20controllers%20for%20unstable%20systems,applications%20due%20to%20system%20drift)
-
-, whereas AVIUS's AI-driven and adaptive control algorithms continuously
+typically cannot easily adjust to unmodeled or drifting conditions​ [[ipo.lbl.gov]](https://ipo.lbl.gov/machine-learning-based-stabilization-controller-for-complex-or-unstable-environments/#:~:text=Traditional%20controllers%20for%20unstable%20systems,applications%20due%20to%20system%20drift), whereas AVIUS's AI-driven and adaptive control algorithms continuously
 fine-tune performance in real time. This results in improved stability,
 responsiveness, and autonomy compared to older platforms. In summary,
 AVIUS offers a differentiated solution by fusing cutting-edge simulation
@@ -696,9 +692,7 @@ Embention's Veronte Autopilot simulation tools for eVTOL testing:
 **NVIDIA Isaac Sim & Omniverse:** In addition to Veronte-specific tools,
 AVIUS uses NVIDIA Isaac Sim for creating rich 3D simulations of the
 eVTOL and its environment. Isaac Sim (built on Omniverse) provides a
-high-fidelity, physics-accurate virtual world​ [[developer.nvidia.com]](https://developer.nvidia.com/isaac/sim#:~:text=NVIDIA%20Isaac%20Sim%E2%84%A2%20is%20a,in%20physically%20based%20virtual%20environments)
-
-where we can model not just the aircraft's physics, but also its sensors
+high-fidelity, physics-accurate virtual world​ [[developer.nvidia.com]](https://developer.nvidia.com/isaac/sim#:~:text=NVIDIA%20Isaac%20Sim%E2%84%A2%20is%20a,in%20physically%20based%20virtual%20environments) where we can model not just the aircraft's physics, but also its sensors
 (camera, LiDAR, etc.) realistically. For instance, we can simulate the
 drone's camera feed with photorealistic rendering and test our computer
 vision algorithms, or simulate LiDAR scans of terrain to test obstacle
